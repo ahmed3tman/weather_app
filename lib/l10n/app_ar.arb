@@ -1,0 +1,24 @@
+{
+  "@@locale": "ar",
+  "appTitle": "تطبيق الطقس",
+  "searchHint": "ابحث عن مدينة...",
+  "humidity": "الرطوبة",
+  "windSpeed": "سرعة الرياح",
+  "chanceOfRain": "احتمال المطر",
+  "today": "اليوم",
+  "sevenDays": "٧ أيام",
+  "offlineWarning": "أوفلاين: يتم عرض البيانات المخزنة مؤقتًا.",
+  "tomorrow": "غداً",
+  "errorMessage": "حدث خطأ، حاول مرة أخرى.",
+  "cityNotFound": "المدينة غير موجودة. يرجى تجربة اسم آخر.",
+  "noInternet": "لا يوجد اتصال بالإنترنت.",
+  "kmh": "{speed} كم/ساعة",
+  "hourlyForecast": "الطقس بالساعة",
+  "@kmh": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  }
+}

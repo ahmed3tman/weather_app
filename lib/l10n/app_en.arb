@@ -1,0 +1,27 @@
+{
+  "@@locale": "en",
+  "appTitle": "Weather App",
+  "@appTitle": {
+    "description": "Title of the application"
+  },
+  "searchHint": "Search for a city...",
+  "humidity": "Humidity",
+  "windSpeed": "Wind Speed",
+  "chanceOfRain": "Rain Chance",
+  "today": "Today",
+  "sevenDays": "7 Days",
+  "offlineWarning": "Offline: Displaying cached data.",
+  "tomorrow": "Tomorrow",
+  "errorMessage": "An error occurred, please try again.",
+  "cityNotFound": "City not found. Please try another name.",
+  "noInternet": "No internet connection.",
+  "kmh": "{speed} km/h",
+  "hourlyForecast": "Hourly Forecast",
+  "@kmh": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  }
+}
