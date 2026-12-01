@@ -55,7 +55,7 @@ class WeatherRemoteDataSource {
     }
   }
 
-  /// Fetches both current weather and forecast in a single API call with days=3.
+  /// Fetches both current weather and forecast in a single API call with days=7.
   Future<({WeatherModel weather, ForecastModel forecast})> fetchUnifiedWeatherData(
     String city, {
     String lang = 'en',
@@ -100,7 +100,7 @@ class WeatherRemoteDataSource {
     }
   }
 
-  /// Gets 3-day weather forecast from remote endpoint.
+  /// Gets the 7-day weather forecast from the remote endpoint.
   Future<ForecastModel> fetchWeatherForecast(String city, {String lang = 'en'}) async {
     try {
       final response = await _dioClient.dio.get(

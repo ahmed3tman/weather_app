@@ -1,27 +1,24 @@
 <div align="center">
 
-# 🌤️ Modern Flutter Weather App
+<h1>🌤️ Modern Flutter Weather App</h1>
 
-A state-of-the-art, feature-rich Weather Application built with **Flutter**, **Clean Architecture**, **BLoC / Cubit**, and **MVVM Pattern**. Delivers real-time current weather metrics, 7-day forecasts, dynamic light/dark glassmorphic themes, instant Arabic/English localization, and single-request API architecture.
+<p>A feature-rich Weather Application built with <strong>Flutter</strong>, <strong>Clean Architecture</strong>, <strong>BLoC / Cubit</strong>, and <strong>MVVM Pattern</strong>. Delivers real-time current weather metrics, 7-day forecasts, dynamic light/dark glassmorphic themes, instant Arabic/English localization, and single-request API architecture.</p>
 
-<p align="center">
+<p>
   <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /></a>
   <a href="https://dart.dev"><img src="https://img.shields.io/badge/Dart-3.x-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" /></a>
   <a href="https://pub.dev/packages/flutter_bloc"><img src="https://img.shields.io/badge/State_Management-BLoC_%2F_Cubit-blue?style=for-the-badge" alt="State Management" /></a>
   <img src="https://img.shields.io/badge/Architecture-Clean_Architecture_%2B_MVVM-success?style=for-the-badge" alt="Architecture" />
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
 </p>
 
----
+<h3>📱 Application Screenshots</h3>
 
-### 📱 Application Screenshots
-
-<div align="center">
+<p>
   <img src="assets/screenshots/IMG_8512.PNG" width="22%" alt="Main Weather Screen Light" />
   <img src="assets/screenshots/IMG_8513.PNG" width="22%" alt="Main Weather Screen Dark" />
   <img src="assets/screenshots/IMG_8514.PNG" width="22%" alt="7-Day Forecast View" />
   <img src="assets/screenshots/IMG_8516.PNG" width="22%" alt="Arabic RTL Layout" />
-</div>
+</p>
 
 </div>
 
@@ -32,10 +29,10 @@ A state-of-the-art, feature-rich Weather Application built with **Flutter**, **C
 - **⚡ Unified Single-Request API Payload**: Optimizes network bandwidth and battery usage by fetching current weather metrics and 7-day daily forecasts in a single unified API call (`forecast.json?days=7`).
 - **🎨 Dynamic Dark & Light Theme System**: Supports seamless light (Vibrant Sky Blue) and dark (Deep Glassmorphic Slate Navy) themes with local persistence via `SharedPreferences`.
 - **🌐 Instant Multi-Language Localization (Arabic / English)**: Full LTR and RTL support with instant cache-based language toggling without redundant network re-fetches.
-- **✨ Zero-Layout-Shift Skeleton Loader**: 100% exact card height parity and static icon/label preservation during loading using layout-matching invisible text anchors (0.0px vertical shift).
+- **✨ Skeleton Loader With Matched Layout**: The loading state mirrors the loaded card layout with invisible text anchors, so the screen does not jump when data arrives.
 - **🔍 Floating Glassmorphic Search Bar**: Autocomplete city search overlay with tap-outside screen dismissal and deduplicated city suggestions.
 - **🔤 Integrated Cairo Typography**: Global custom typography using 8 font weights of `Cairo` across all UI components for both Arabic and English text.
-- **🔐 Secure API Key Isolation**: Environment isolation utilizing `.env` files and `flutter_dotenv` to prevent sensitive API key leaks.
+- **🔐 API Key Kept Out of the Repo**: The WeatherAPI key is read from a local `.env` file through `flutter_dotenv` and `.env` is git-ignored, so no key is committed. Because `.env` is bundled as a Flutter asset, treat this as keeping keys out of source control rather than hiding them from someone who inspects a built binary.
 - **📴 Offline Cache Resilience**: Gracefully displays cached weather data and user notifications when internet connectivity is offline.
 
 ---
@@ -168,10 +165,18 @@ lib/
    flutter run
    ```
 
-5. **Run Unit & Widget Tests**
+5. **Run the Tests**
    ```bash
    flutter test
    ```
+
+   `test/weather_model_test.dart` and `test/forecast_model_test.dart` cover JSON parsing, defaults and serialization round-trips. They are pure Dart, so they need no network or API key.
+
+---
+
+## 📄 License
+
+No open-source license is granted for this repository. The source is published for portfolio review; copyright stays with the author. Ask before reusing it.
 
 ---
 

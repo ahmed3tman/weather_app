@@ -26,7 +26,7 @@ class WeatherCubit extends Cubit<WeatherState> {
       final isConnected = await repo.networkChecker.isConnected;
 
       if (isConnected) {
-        // Single API request for both current weather & 3-day forecast
+        // Single API request for both current weather & 7-day forecast
         final data = await repo.remoteDataSource.fetchUnifiedWeatherData(city, lang: lang);
         await repo.localDataSource.cacheWeatherData(
           data.weather as dynamic,
